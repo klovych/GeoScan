@@ -1,0 +1,217 @@
+{
+  "$schema": "data.schema.json",
+  "Facebook": {
+    "errorType": "status_code",
+    "url": "https://www.facebook.com/{}",
+    "urlMain": "https://www.facebook.com/",
+    "username_claimed": "blue"
+  },
+  "Instagram": {
+    "errorType": "status_code",
+    "url": "https://www.instagram.com/{}",
+    "urlMain": "https://www.instagram.com/",
+    "username_claimed": "blue"
+  },
+  "LinkedIn": {
+    "errorType": "status_code",
+    "url": "https://www.linkedin.com/in/{}",
+    "urlMain": "https://www.linkedin.com/",
+    "username_claimed": "blue"
+  },
+  "Telegram": {
+    "errorType": "response_url",
+    "errorUrl": "https://t.me/",
+    "url": "https://t.me/{}",
+    "urlMain": "https://t.me/",
+    "username_claimed": "durov"
+  },
+  "Twitter": {
+    "errorType": "status_code",
+    "url": "https://twitter.com/{}",
+    "urlMain": "https://twitter.com/",
+    "username_claimed": "jack"
+  },
+  "Pinterest": {
+    "errorType": "status_code",
+    "url": "https://www.pinterest.com/{}",
+    "urlMain": "https://www.pinterest.com/",
+    "username_claimed": "blue"
+  },
+  "YouTube": {
+    "errorType": "status_code",
+    "url": "https://www.youtube.com/{}",
+    "urlMain": "https://www.youtube.com/",
+    "username_claimed": "test"
+  },
+  "TikTok": {
+    "errorType": "status_code",
+    "url": "https://www.tiktok.com/@{}",
+    "urlMain": "https://www.tiktok.com/",
+    "username_claimed": "test"
+  },
+  "Reddit": {
+    "errorType": "status_code",
+    "url": "https://www.reddit.com/user/{}",
+    "urlMain": "https://www.reddit.com/",
+    "username_claimed": "blue"
+  },
+  "GitHub": {
+    "errorType": "status_code",
+    "regexCheck": "^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$",
+    "url": "https://github.com/{}",
+    "urlMain": "https://github.com/",
+    "username_claimed": "blue"
+  },
+  "Discord": {
+    "errorType": "message",
+    "url": "https://discord.com",
+    "urlMain": "https://discord.com/",
+    "urlProbe": "https://discord.com/api/v9/unique-username/username-attempt-unauthed",
+    "errorMsg": ["{\"taken\":false}", "The resource is being rate limited"],
+    "request_method": "POST",
+    "request_payload": {
+      "username": "{}"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "username_claimed": "blue"
+  },
+  "Snapchat": {
+    "errorType": "status_code",
+    "url": "https://t.snapchat.com/add/{}",
+    "urlMain": "https://www.snapchat.com/",
+    "username_claimed": "teamsnapchat"
+  },
+  "WhatsApp": {
+    "errorType": "status_code",
+    "url": "https://wa.me/{}",
+    "urlMain": "https://www.whatsapp.com/",
+    "username_claimed": "test"
+  },
+  "Viber": {
+    "errorType": "status_code",
+    "url": "https://vr.co/{}",
+    "urlMain": "https://www.viber.com/",
+    "username_claimed": "test"
+  },
+  "forum.ge": {
+    "errorMsg": "მომხმარებელი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://forum.ge/member.php?username={}",
+    "urlMain": "https://forum.ge/",
+    "username_claimed": "admin"
+  },
+  "myauto.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.myauto.ge/user/{}",
+    "urlMain": "https://www.myauto.ge/",
+    "username_claimed": "test"
+  },
+  "jobs.ge": {
+    "errorMsg": "მომხმარებელი ვერ მოიძებნა",
+    "errorType": "message",
+    "url": "https://jobs.ge/users/{}",
+    "urlMain": "https://jobs.ge/",
+    "username_claimed": "admin"
+  },
+  "gancxadeba.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.gancxadeba.ge/user/{}",
+    "urlMain": "https://www.gancxadeba.ge/",
+    "username_claimed": "test"
+  },
+  "ss.ge": {
+    "errorMsg": "მომხმარებელი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://www.ss.ge/user/{}",
+    "urlMain": "https://www.ss.ge/",
+    "username_claimed": "admin"
+  },
+  "ebay.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.ebay.ge/user/{}",
+    "urlMain": "https://www.ebay.ge/",
+    "username_claimed": "test"
+  },
+  "tbi.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.tbi.ge/user/{}",
+    "urlMain": "https://www.tbi.ge/",
+    "username_claimed": "admin"
+  },
+  "liberty.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.liberty.ge/user/{}",
+    "urlMain": "https://www.liberty.ge/",
+    "username_claimed": "test"
+  },
+  "silknet.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.silknet.ge/user/{}",
+    "urlMain": "https://www.silknet.ge/",
+    "username_claimed": "admin"
+  },
+  "magti.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.magti.ge/user/{}",
+    "urlMain": "https://www.magti.ge/",
+    "username_claimed": "test"
+  },
+  "georgianjournal.ge": {
+    "errorMsg": "მომხმარებელი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://www.georgianjournal.ge/author/{}",
+    "urlMain": "https://www.georgianjournal.ge/",
+    "username_claimed": "admin"
+  },
+  "civil.ge": {
+    "errorMsg": "ავტორი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://civil.ge/author/{}",
+    "urlMain": "https://civil.ge/",
+    "username_claimed": "test"
+  },
+  "interpressnews.ge": {
+    "errorMsg": "ავტორი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://www.interpressnews.ge/author/{}",
+    "urlMain": "https://www.interpressnews.ge/",
+    "username_claimed": "admin"
+  },
+  "tvpirveli.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://tvpirveli.ge/user/{}",
+    "urlMain": "https://tvpirveli.ge/",
+    "username_claimed": "test"
+  },
+  "imedi.ge": {
+    "errorMsg": "მომხმარებელი არ არსებობს",
+    "errorType": "message",
+    "url": "https://www.imedi.ge/user/{}",
+    "urlMain": "https://www.imedi.ge/",
+    "username_claimed": "admin"
+  },
+  "rustavi2.ge": {
+    "errorMsg": "ავტორი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://www.rustavi2.ge/author/{}",
+    "urlMain": "https://www.rustavi2.ge/",
+    "username_claimed": "test"
+  },
+  "palitra.ge": {
+    "errorMsg": "მომხმარებელი არ მოიძებნა",
+    "errorType": "message",
+    "url": "https://palitra.ge/user/{}",
+    "urlMain": "https://palitra.ge/",
+    "username_claimed": "admin"
+  }
+}
